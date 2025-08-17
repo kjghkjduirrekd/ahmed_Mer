@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة إشهار معلومات</title>
+  <!-- استدعاء أيقونات Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: "Cairo", Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fafb;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #ff5722;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e64a19;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 40px;
+      color: #333;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px 20px;
+      width: 280px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+    .card i {
+      font-size: 40px;
+      color: #4facfe;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #4facfe;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مرحبا بك في صفحة المعلومات</h1>
+    <p>معلومات مفيدة وملخصات سريعة بلمسة عصرية</p>
+    <a href="#info" class="btn">اكتشف المزيد</a>
+  </header>
+
+  <section id="info">
+    <h2>ماذا نقدم لك؟</h2>
+    <div class="features">
+      <div class="card">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h3>أفكار جديدة</h3>
+        <p>نقدم لك أفكاراً مميزة تساعدك على التعلم والتطور.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-book"></i>
+        <h3>معلومات موثوقة</h3>
+        <p>مصادر دقيقة ومحتوى مبسط وسهل الفهم.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-users"></i>
+        <h3>مجتمع متفاعل</h3>
+        <p>شارك المعرفة وتبادل الخبرات مع الآخرين.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 صفحة المعلومات | جميع الحقوق محفوظة</p>
+    <p>
+      تابعنا على:
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </p>
+  </footer>
+</body>
+</html>
